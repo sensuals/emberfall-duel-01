@@ -4,7 +4,8 @@
 [![rank](https://make.fun/badge/best-card-game-20261218-0000/sensuals/emberfall-duel-01/rank.svg)](https://make.fun/c/best-card-game-20261218-0000)
 [![reward](https://make.fun/badge/best-card-game-20261218-0000/sensuals/emberfall-duel-01/reward.svg)](https://make.fun/c/best-card-game-20261218-0000)
 
-A complete, original card game that plays offline in a desktop browser.
+Entered in [Make the best card game](https://make.fun/bounty/best-card-game-20261218-0000)
+on make.fun. A complete, original card game that plays offline in a desktop browser.
 Play creature cards into three lanes, break the guard in each lane, and
 bring the Ember King's 20 life to zero before yours runs out.
 
